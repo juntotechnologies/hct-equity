@@ -6,12 +6,12 @@ Short PR-specific notes for completed and planned work.
 
 | Doc | Description |
 |-----|-------------|
-| [PR 5: Adopt MIT + NO CLAUDE for project code](./5-mitnc-license.md) | Relicense project code. |
 
 ### Archive
 
 | Doc | Description |
 |-----|-------------|
+| [PR 5: Adopt MIT + NO CLAUDE for project code](./archive/5-mitnc-license.md) | Relicense project code. |
 | [PR 4: regular reviewer, not hostile](./archive/4-regular-reviewer.md) | `AGENTS.md` tells agents to reread their diff as a regular reviewer. |
 | [PR 1: Bootstrap the repository](./archive/1-bootstrap.md) | Adds the uv project, configuration, EDA module, AGENTS.md files and PR templates. |
 | [PR 2: Notebook on prognosis and treatment effect](./archive/2-prognosis-vs-treatment.md) | Teaches why a prognostic model cannot choose a treatment, and what DCA can evaluate. |

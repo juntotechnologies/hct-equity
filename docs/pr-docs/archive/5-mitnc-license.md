@@ -1,6 +1,6 @@
 # PR 5: Adopt MIT + NO CLAUDE for project code
 
-Status: underway
+Status: done
 
 Branch: `chore/mitnc-license`
 
