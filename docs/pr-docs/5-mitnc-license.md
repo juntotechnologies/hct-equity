@@ -1,6 +1,6 @@
-# PR planned: Adopt MIT + NO CLAUDE for project code
+# PR 5: Adopt MIT + NO CLAUDE for project code
 
-Status: planned
+Status: underway
 
 Branch: `chore/mitnc-license`
 
@@ -16,7 +16,7 @@ License and README ready for the repository checks.
 
 - [x] Replace the project license and keep the original copyright notice.
 - [x] Update the README license statement and keep its data exclusion.
-- [ ] Run the license check and repository tests on the PR head.
+- [x] Run the license check and repository tests on the PR head.
 
 ## Smoke Tests
 
