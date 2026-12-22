@@ -6,6 +6,7 @@ Short PR-specific notes for completed and planned work.
 
 | Doc | Description |
 |-----|-------------|
+| [Adopt MIT + NO CLAUDE for project code](./planned-mitnc-license.md) | Relicense project code. |
 
 ### Archive
 
