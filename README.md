@@ -25,4 +25,4 @@ Tushar Deshpande, Deniz Akdemir, Walter Reade, Ashley Chow, Maggie Demkin, and Y
 
 ## License
 
-Code: MIT. See `LICENSE`. The license does not cover the competition data.
+Code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). The license does not cover the competition data.
