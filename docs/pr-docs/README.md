@@ -6,7 +6,7 @@ Short PR-specific notes for completed and planned work.
 
 | Doc | Description |
 |-----|-------------|
-| [Upgrade project license to MIT + No Capture](./planned-mitnc-1-1.md) | Relicense project code. |
+| [PR 6: Upgrade project license to MIT + No Capture](./6-mitnc-1-1.md) | Relicense project code. |
 
 ### Archive
 
